@@ -1,0 +1,8 @@
+{% extends 'base.html' %} {% block content %}
+<form action="add" method="POST">
+  {% csrf_token %} Enter name:<input type="text" name="name" id="name" /> Enter
+  age:
+  <input type="text" name="age" id="age" />
+  <input type="submit" />
+</form>
+{% endblock %}

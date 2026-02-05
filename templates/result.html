@@ -1,0 +1,15 @@
+{% extends 'base.html' %} {% block content %}
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+  </tr>
+  {% for students in student %}
+  <tr>
+    <td>{{students.name}}</td>
+    <td>{{students.age}}</td>
+  </tr>
+  {% endfor%}
+</table>
+<a href="/">Add another</a>
+{% endblock%}
